@@ -1,3 +1,3 @@
 # ffxiv-speedruns
 
-FFXIV speedrun
+FFXIV speedruns
